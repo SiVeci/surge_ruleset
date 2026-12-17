@@ -1,0 +1,11 @@
+[Rule]
+DOMAIN-SET,https://cdn.jsdelivr.net/gh/SiVeci/surge_ruleset@main/openai.txt,💡AI
+DOMAIN-SET,https://cdn.jsdelivr.net/gh/SiVeci/surge_ruleset@main/anthropic.txt,💡AI
+RULE-SET,https://cdn.jsdelivr.net/gh/SiVeci/surge_ruleset@main/ai-custom.list,💡AI
+RULE-SET,https://cdn.jsdelivr.net/gh/Loyalsoldier/surge-rules@release/ruleset/telegramcidr.txt,✈️Telegram
+RULE-SET,https://cdn.jsdelivr.net/gh/SiVeci/surge_ruleset@main/top-foreign.list,🔰国外流量
+RULE-SET,https://cdn.jsdelivr.net/gh/SiVeci/surge_ruleset@main/direct-custom.list,DIRECT
+DOMAIN-SET,https://cdn.jsdelivr.net/gh/Loyalsoldier/surge-rules@release/private.txt,DIRECT
+DOMAIN-SET,https://cdn.jsdelivr.net/gh/Loyalsoldier/surge-rules@release/direct.txt,DIRECT
+RULE-SET,https://cdn.jsdelivr.net/gh/Loyalsoldier/surge-rules@release/ruleset/cncidr.txt,DIRECT
+RULE-SET,https://cdn.jsdelivr.net/gh/SiVeci/surge_ruleset@main/lan-cidr.list,DIRECT
