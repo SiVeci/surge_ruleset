@@ -1,0 +1,19 @@
+[Proxy Group]
+🌏Autotest = url-test, include-other-group="✅️Manually", tolerance=50, hidden=true
+🇦🇺澳大利亚 = url-test, include-other-group="✅️Manually", policy-regex-filter=.*澳大利亚.*, tolerance=50, hidden=true
+🇨🇦加拿大 = url-test, include-other-group="✅️Manually", policy-regex-filter=.*加拿大.*, tolerance=50, hidden=true
+🇩🇪德国 = url-test, include-other-group="✅️Manually", policy-regex-filter=.*德国.*, tolerance=50, hidden=true
+🇫🇷法国 = url-test, include-other-group="✅️Manually", policy-regex-filter=.*法国.*, tolerance=50, hidden=true
+🇭🇰香港 = url-test, include-other-group="✅️Manually", policy-regex-filter=.*香港.*, tolerance=50, hidden=true
+🇮🇳印度 = url-test, include-other-group="✅️Manually", policy-regex-filter=.*印度.*, tolerance=50, hidden=true
+🇯🇵日本 = url-test, include-other-group="✅️Manually", policy-regex-filter=.*日本.*, tolerance=50, hidden=true
+🇰🇷韩国 = url-test, include-other-group="✅️Manually", policy-regex-filter=.*韩国.*, tolerance=50, hidden=true
+🇸🇬新加坡 = url-test, include-other-group="✅️Manually", policy-regex-filter=.*新加坡.*, tolerance=50, hidden=true
+🇹🇼台湾 = url-test, include-other-group="✅️Manually", policy-regex-filter=.*台湾.*, tolerance=50, hidden=true
+🇬🇧英国 = url-test, include-other-group="✅️Manually", policy-regex-filter=.*英国.*, tolerance=50, hidden=true
+🇺🇸美国 = url-test, include-other-group="✅️Manually", policy-regex-filter=.*美国.*, tolerance=50, hidden=true
+[Rule]
+DOMAIN-SET,https://cdn.jsdelivr.net/gh/SiVeci/surge_ruleset@main/google.txt,🇬谷歌
+DOMAIN-SET,https://cdn.jsdelivr.net/gh/Loyalsoldier/surge-rules@release/google.txt,🇬谷歌
+DOMAIN-SET,https://cdn.jsdelivr.net/gh/SiVeci/surge_ruleset@main/openai.txt,💡AI
+DOMAIN-SET,https://cdn.jsdelivr.net/gh/SiVeci/surge_ruleset@main/anthropic.txt,💡AI
